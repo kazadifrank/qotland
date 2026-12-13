@@ -1,5 +1,6 @@
 <!DOCTYPE html><meta charset="utf-8"><title>qotland sender</title><body>sending…<script>
-const f = new URLSearchParams(location.search).get('img');
-fetch(f).then(r => r.blob()).then(b => { opener.postMessage({ qimg: b, name: f }, 'https://www.instagram.com'); document.body.textContent = 'sent ' + f + ' ' + b.size; setTimeout(() => close(), 800); })
+const fs = new URLSearchParams(location.search).get('img').split(',');
+Promise.all(fs.map(f => fetch(f).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.blob(); })))
+.then(bs => { opener.postMessage({ qimgs: bs, names: fs }, 'https://www.instagram.com'); document.body.textContent = 'sent ' + bs.length; setTimeout(() => close(), 800); })
 .catch(e => document.body.textContent = 'error ' + e);
 </script>
