@@ -1,0 +1,5 @@
+<!DOCTYPE html><meta charset="utf-8"><title>qotland sender</title><body>sending…<script>
+const f = new URLSearchParams(location.search).get('img');
+fetch(f).then(r => r.blob()).then(b => { opener.postMessage({ qimg: b, name: f }, 'https://www.instagram.com'); document.body.textContent = 'sent ' + f + ' ' + b.size; setTimeout(() => close(), 800); })
+.catch(e => document.body.textContent = 'error ' + e);
+</script>
