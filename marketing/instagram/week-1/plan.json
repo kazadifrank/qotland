@@ -1,0 +1,193 @@
+{
+ "instagram": [
+  {
+   "id": "ig01",
+   "slot": "2026-12-14 07:00",
+   "type": "note",
+   "text": "you're allowed to start over<br>as many times<br>as you need.",
+   "caption": "New week, new try. Nobody's counting but you 🤍\nSave this for the next time you feel behind.\n\n#reminder #startover #selfgrowth #mindset #gentlereminder #qotland"
+  },
+  {
+   "id": "ig02",
+   "slot": "2026-12-14 19:00",
+   "type": "black",
+   "text": "Rest is not a reward.<br>It's part of the work.",
+   "caption": "Close the laptop tonight. Seriously 🌙\nTag the friend who never takes a break.\n\n#rest #selfcare #burnout #mentalhealth #slowliving #qotland"
+  },
+  {
+   "id": "ig03",
+   "slot": "2026-12-15 07:00",
+   "type": "word",
+   "text": "Enough",
+   "sub": "you already are.",
+   "caption": "Just in case nobody told you this week.\nSend it to someone who needs it ☀️\n\n#selflove #youareenough #reminder #mentalhealth #positivevibes #qotland"
+  },
+  {
+   "id": "ig04",
+   "slot": "2026-12-15 19:00",
+   "type": "white",
+   "text": "Be the friend<br>you needed<br>at sixteen.",
+   "caption": "Somebody younger is watching how you treat people 🤍\nWho was that friend for you?\n\n#friendship #kindness #bekind #growth #love #qotland"
+  },
+  {
+   "id": "ig05",
+   "slot": "2026-12-16 07:00",
+   "type": "black",
+   "text": "It always seems impossible<br>until it's done.",
+   "author": "Nelson Mandela",
+   "caption": "Whatever you're scared to start today, start it badly. That still counts 💪\n\n#motivation #mandela #startnow #mindset #keepgoing #qotland"
+  },
+  {
+   "id": "ig06",
+   "slot": "2026-12-16 19:00",
+   "type": "note",
+   "text": "the people who really love you<br>won't need you<br>to be perfect.",
+   "caption": "Let yourself be a little messy around the right people 🤍\nSave this one.\n\n#love #friendship #realfriends #selflove #reminder #qotland"
+  },
+  {
+   "id": "ig07",
+   "slot": "2026-12-17 07:00",
+   "type": "white",
+   "text": "Small steps<br>still count<br>as moving.",
+   "caption": "Did one small thing today? That's progress. Don't let anyone (including you) tell you otherwise.\n\n#progress #smallsteps #selfgrowth #discipline #keepgoing #qotland"
+  },
+  {
+   "id": "ig08",
+   "slot": "2026-12-17 19:00",
+   "type": "black",
+   "text": "Protect your peace,<br>even if it means<br>a quieter life.",
+   "caption": "Fewer people, fewer plans, more calm. Honestly not a bad deal 🌙\n\n#peace #protectyourpeace #boundaries #mentalhealth #calm #qotland"
+  },
+  {
+   "id": "ig09",
+   "slot": "2026-12-18 07:00",
+   "type": "word",
+   "text": "Soft",
+   "sub": "doesn't mean weak.",
+   "caption": "Being gentle in a loud world takes guts 🤍\nTag someone soft and strong.\n\n#soft #kindness #strength #selflove #glowup #qotland"
+  },
+  {
+   "id": "ig10",
+   "slot": "2026-12-18 19:00",
+   "type": "white",
+   "text": "Whether you think you can,<br>or you think you can't,<br>you're right.",
+   "author": "Henry Ford",
+   "caption": "So… which one are you picking this week? 👇\n\n#mindset #motivation #believe #henryford #selfbelief #qotland"
+  },
+  {
+   "id": "ig11",
+   "slot": "2026-12-19 07:00",
+   "type": "note",
+   "text": "you don't have to be productive to deserve a slow saturday.",
+   "label": "weekend reminder,",
+   "caption": "Pyjamas, coffee, zero guilt ☕\nSave this for your lazy days.\n\n#weekend #saturday #rest #slowliving #selfcare #qotland"
+  },
+  {
+   "id": "ig12",
+   "slot": "2026-12-19 19:00",
+   "type": "black",
+   "text": "Call them.<br>You'll be glad<br>you did.",
+   "caption": "You know exactly who you're thinking of right now 📞\n\n#love #family #friendship #calltheparents #reminder #qotland"
+  },
+  {
+   "id": "ig13",
+   "slot": "2026-12-20 07:00",
+   "type": "white",
+   "text": "Sunday reset:<br>clean room,<br>clear head,<br>kind thoughts.",
+   "caption": "Pick one and do it before noon ✨ Which one are you doing?\n\n#sundayreset #sunday #selfcare #glowup #routine #qotland"
+  },
+  {
+   "id": "ig14",
+   "slot": "2026-12-20 19:00",
+   "type": "black",
+   "text": "Next week,<br>be a little easier<br>on yourself.",
+   "caption": "You did more than you think this week 🤍\nSend this to someone who's been hard on themselves.\n\n#selfcompassion #newweek #mentalhealth #selflove #reminder #qotland"
+  }
+ ],
+ "whatsapp": [
+  {
+   "id": "wa01",
+   "slot": "2026-12-14 07:00",
+   "image": null,
+   "text": "Bonjour tout le monde ☀️\nNouvelle semaine. Pas besoin qu'elle soit parfaite, juste un peu meilleure que la dernière.\nOn commence doucement ?"
+  },
+  {
+   "id": "wa02",
+   "slot": "2026-12-14 19:00",
+   "image": "ig02",
+   "text": "Ce soir, on se repose sans culpabiliser 🌙\nRest is part of the work."
+  },
+  {
+   "id": "wa03",
+   "slot": "2026-12-15 07:00",
+   "image": null,
+   "text": "Good morning 🤍\nQuick one: drink a glass of water before your phone gets all your attention. Your body will thank you."
+  },
+  {
+   "id": "wa04",
+   "slot": "2026-12-15 19:00",
+   "image": null,
+   "text": "Question du soir 👇\nC'est qui la personne qui a été là pour toi quand tu avais 16 ans ? Tu lui as déjà dit merci ?"
+  },
+  {
+   "id": "wa05",
+   "slot": "2026-12-16 07:00",
+   "image": "ig05",
+   "text": "That thing you've been putting off… today's a good day for it 💪"
+  },
+  {
+   "id": "wa06",
+   "slot": "2026-12-16 19:00",
+   "image": null,
+   "text": "Petit rappel : les bonnes personnes ne te demandent pas d'être parfait(e). Elles veulent juste que tu sois là 🤍"
+  },
+  {
+   "id": "wa07",
+   "slot": "2026-12-17 07:00",
+   "image": null,
+   "text": "Mid-week check ✨\nYou don't have to do everything today. Just do the next small thing."
+  },
+  {
+   "id": "wa08",
+   "slot": "2026-12-17 19:00",
+   "image": "ig08",
+   "text": "Moins de bruit, plus de paix. Bonne soirée à tous 🌙"
+  },
+  {
+   "id": "wa09",
+   "slot": "2026-12-18 07:00",
+   "image": null,
+   "text": "Bonjour ☀️\nSois doux avec toi aujourd'hui. Et avec les autres aussi, on ne sait jamais ce qu'ils traversent."
+  },
+  {
+   "id": "wa10",
+   "slot": "2026-12-18 19:00",
+   "image": null,
+   "text": "Honest question: what's one thing you're proud of this week? Even a tiny one counts 👇"
+  },
+  {
+   "id": "wa11",
+   "slot": "2026-12-19 07:00",
+   "image": "ig11",
+   "text": "Samedi = zéro culpabilité ☕ Repose-toi bien."
+  },
+  {
+   "id": "wa12",
+   "slot": "2026-12-19 19:00",
+   "image": null,
+   "text": "Saturday night mission 📞\nCall your mom, your dad, your grandma, your best friend. Just say hi. That's it."
+  },
+  {
+   "id": "wa13",
+   "slot": "2026-12-20 07:00",
+   "image": "ig13",
+   "text": "Sunday reset ✨ Choisis-en un et fais-le avant midi."
+  },
+  {
+   "id": "wa14",
+   "slot": "2026-12-20 19:00",
+   "image": null,
+   "text": "Before the new week starts: you did better than you think. Be a little easier on yourself 🤍\nBonne semaine à tous."
+  }
+ ]
+}
